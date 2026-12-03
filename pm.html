@@ -333,6 +333,17 @@ footer .accent{color:var(--acc)}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .fade-in,.reveal{opacity:1;transform:none}
 }
+/* правки 03.12: шапка правее, «О себе» шире, мягче края фото */
+.hero-photo{left:calc(50% + 110px)}
+@media (max-width:1100px){.hero-photo{left:calc(50% + 60px)}}
+#me>.container>.me-grid{grid-column:1/-1;grid-template-columns:1.15fr 1fr;gap:56px}
+.me-photo img{
+  -webkit-mask-image:radial-gradient(ellipse 85% 85% at 50% 48%,#000 78%,transparent 100%);
+  mask-image:radial-gradient(ellipse 85% 85% at 50% 48%,#000 78%,transparent 100%)}
+@media (max-width:820px){
+  .hero-photo{left:auto}
+  #me>.container>.me-grid{grid-template-columns:1fr;gap:20px}
+}
 </style>
 </head>
 <body>
