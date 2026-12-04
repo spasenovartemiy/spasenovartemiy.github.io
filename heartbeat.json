@@ -1,8 +1,8 @@
 {
-  "ts": "2026-12-04T12:10:29Z",
+  "ts": "2026-12-04T12:26:32Z",
   "cycle": "channels",
   "status": "ok",
   "channels_read": 1,
   "channels_total": 1,
-  "uptime_sec": 130761
+  "uptime_sec": 0
 }
